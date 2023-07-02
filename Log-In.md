@@ -224,7 +224,7 @@ login.addEventListener("click",function(){
 ## 아이디 중복체크(사용가능한 아이디)
 ![아이디 중복체크(사용가능한 아이디)](https://user-images.githubusercontent.com/119985173/236879097-94fc80f3-fece-451d-9a1d-3c6d04e6ff0a.PNG)
 > - 데이터베이스 내에 존재하지 않는 아이디라면, "사용가능한 아이디입니다" 라고 출력되고 통과되도록 구현했습니다.
-> - 조건이 통과되면, success += 1;를 사용해서 1씩 올라가도록 했습니다.
+> - 조건이 통과되면, `success += 1;` 를 사용해서 1씩 올라가도록 했습니다.
 <br/>
  
 ## 비밀번호 체크
@@ -245,7 +245,7 @@ login.addEventListener("click",function(){
  
 ## 회원가입완료
 ![회원가입 완료](https://user-images.githubusercontent.com/119985173/236879115-55d2331a-1cc1-4807-97fc-f2cabf164678.PNG)
-> - SUBMIT 버튼을 눌렀을 때, 모든 조건이 통과되어 success가 5가 되었으면 "환영합니다." 라는 알림창이 출력되도록 구현했습니다.
+> - SUBMIT 버튼을 눌렀을 때, 모든 조건이 통과되어 `success`가 5가 되었으면 "환영합니다." 라는 알림창이 출력되도록 구현했습니다.
 <br/>
  
 ---
