@@ -31,9 +31,11 @@ if($_SESSION['id']=="admin"){
 ## admin 음악관리
 ![admin 음악관리](https://user-images.githubusercontent.com/119985173/236879065-077d775a-9697-46f2-b9a1-287fd46b307e.PNG)
 ```js
+[adminmusicList.php]
+
 <?php
 	session_start();
-  $conn = mysqli_connect("localhost","hanyoko","gks2060!","hanyoko");
+  $conn = mysqli_connect("#","#","#","#");
   $sql = "select * from musiclists order by musiclists.m_no desc LIMIT 30 ";
   $result = mysqli_query($conn, $sql);
   $list = "";
@@ -81,6 +83,8 @@ if($_SESSION['id']=="admin"){
 ```
 
 ```js
+[music_delete.php]
+
 <?php
 	$conn= mysqli_connect("localhost","hanyoko","gks2060!","hanyoko");
 	$sql= "delete from musiclists where m_no={$_POST['no']}";
