@@ -1,5 +1,4 @@
-# Log In
-### 로그인을 위한 페이지들
+# 로그인을 위한 페이지들
 <br/>
 
 # YZA
@@ -9,8 +8,7 @@
 ### YZA 로그인 전
 ![YZA 로그인 전](https://user-images.githubusercontent.com/119985173/236879068-19495748-ad81-42a3-b3aa-4b8f38248604.PNG)
 
->깔끔한 화면을 구현하고 싶다는 생각이 있어서 필요한 버튼만 출력되도록 했으며,<br/>
->사용자가 필요한 활동을 클릭했을 때 나타나도록 구현했습니다.
+> - 깔끔한 화면을 구현하고 싶다는 생각이 있어서 필요한 버튼만 출력되도록 했으며, 사용자가 필요한 활동을 클릭했을 때 나타나도록 구현했습니다.
 ```php
 [index.php]
 
@@ -78,7 +76,7 @@ login.addEventListener("click",function(){
 ```
 > - 가장 위에 위치한 YZA를 클릭하면 Main 페이지로 이동하도록 구현했습니다. <br/>
 > - 첫번째 버튼인 YZA를 클릭하면 Log In을 할 수 있도록, ID와 Password의 input 창과 Log In button이 나타납니다. <br/>
-> - index.php 를 보면, class="logdiv" 안에 ID(input) / Password(input) / Log In(button)이 있지만 나타나지 않습니다. css의 overflow: hidden을 사용해서 숨겨두었고, JS의 addEventListener("click")에 toggle 기능으로 .on class를 입력했다가 삭제했다가 할 수 있도록 구현했습니다. <br/>
+> - `index.php` 를 보면, class="logdiv" 안에 ID(input) / Password(input) / Log In(button)이 있지만 나타나지 않습니다. css의 `overflow: hidden` 을 사용해서 숨겨두었고, JS의 `addEventListener("click")` 에 `toggle` 기능으로 `.on` class를 입력했다가 삭제했다가 할 수 있도록 구현했습니다. <br/>
 > - 가장 아래에 위치한 Join Us를 클릭하면 회원가입 페이지로 넘어가게됩니다. <br/>
 
 <br/>
@@ -290,7 +288,7 @@ login.addEventListener("click",function(){
 ```
 > - 로그인이 되어 있으면 저장된 아이디 값을 받아와서 `<p class="logout"><?=$_SESSION['id']."님 안녕하세요."?></p>` 에 담아줍니다.
 > - 로그인 전에 출력되던 아이디와 비밀번호은 사라지고 "아이디님 안녕하세요." 라는 문구가 출력됩니다.
-> - Join Us 버튼 역시 display: none 으로 사라지도록 구현했습니다.
+> - Join Us 버튼 역시 `display: none` 으로 사라지도록 구현했습니다.
 <br/>
  
 ### 로그아웃 되었을 때
