@@ -5,6 +5,7 @@
 # YZA
 ### YZA 시작화면
 ![YZA 시작화면](https://user-images.githubusercontent.com/119985173/236879075-e0ced4c0-3cbf-496b-93c4-9731f3674580.PNG)
+
 ### YZA 로그인 전
 ![YZA 로그인 전](https://user-images.githubusercontent.com/119985173/236879068-19495748-ad81-42a3-b3aa-4b8f38248604.PNG)
 
@@ -209,29 +210,92 @@ login.addEventListener("click",function(){
 			}
 		</script>
 ```
+
 ### 아이디 중복체크(이미 등록된 아이디)
 ![아이디 중복체크(이미 등록된 아이디)](https://user-images.githubusercontent.com/119985173/236879098-5d3c550f-39ac-4f77-ad0b-a6a32025a0c6.PNG)
 > - 데이터베이스와 연결해두어, 데이터베이스 내에 동일한 아이디가 있으면 "이미 등록된 아이디입니다." 라고 출력되도록 했습니다.
+<br/>
+ 
 ### 아이디 중복체크(사용가능한 아이디)
 ![아이디 중복체크(사용가능한 아이디)](https://user-images.githubusercontent.com/119985173/236879097-94fc80f3-fece-451d-9a1d-3c6d04e6ff0a.PNG)
 > - 데이터베이스 내에 존재하지 않는 아이디라면, "사용가능한 아이디입니다" 라고 출력되고 통과되도록 구현했습니다.
 > - 조건이 통과되면, success += 1;를 사용해서 1씩 올라가도록 했습니다.
+<br/>
+ 
 ### 비밀번호 체크
 ![비밀번호 체크](https://user-images.githubusercontent.com/119985173/236879088-56c642be-e79f-4872-be90-57ae5d8c0bac.PNG)
 > - 비밀번호는 정규표현식을 사용하여 규칙으로 8자 이상으로 영대소문자, 숫자, 특수문자를 조합하여 입력하도록 했습니다.
+<br/>
+ 
 ### 비밀번호 확인 
 ![비밀번호 확인](https://user-images.githubusercontent.com/119985173/236879089-cda6a296-8514-473f-ade3-9de50d1119cf.PNG)
 > - 비밀번호가 정규표현식 조건을 통과했으며, 동일하다면 "확인되었습니다" 라고 출력되도록 구현했습니다.
+<br/>
+ 
 ### 이름 / 휴대폰 번호 / 주소 확인
 ![이름 확인](https://user-images.githubusercontent.com/119985173/236879102-0abb05f3-c654-436b-b8b5-562a90bb920b.PNG)
 ![휴대폰 번호 확인](https://user-images.githubusercontent.com/119985173/236879122-d11dc42f-f7f4-463c-843d-8200b3b3433d.PNG)
 > - 이름, 휴대폰번호 그리고 주소는 입력하지 않는다면 "다시 확인해주세요" 라는 문구가 출력되도록 했고, 입력이 되었다면 정상적으로 통과되도록 했습니다.
+<br/>
+ 
 ### 회원가입완료
 ![회원가입 완료](https://user-images.githubusercontent.com/119985173/236879115-55d2331a-1cc1-4807-97fc-f2cabf164678.PNG)
 > - SUBMIT 버튼을 눌렀을 때, 모든 조건이 통과되어 success가 5가 되었으면 "환영합니다." 라는 알림창이 출력되도록 했습니다.
+<br/>
+ 
+---
+
+<br/ >
+
+# Log In
+
+### 로그인 시도
+![로그인 시도](https://github.com/hanyoko/PLAYLIST/assets/119985173/4ddc1af9-02e7-44d3-91c2-5adff72069c5)
+> - 회원가입 했던 아이디와 비밀번호 입력
+<br/>
+ 
 ### 로그인 완료
 ![로그인 완료](https://user-images.githubusercontent.com/119985173/236879085-04ed54a8-8c1b-4cce-9db4-2ed0b448a014.PNG)
 > - 입력한 아이디와 비밀번호가 데이터베이스와 일치하면 "로그인 되었습니다." 라는 알림창을 출력되도록 했습니다.
+<br/>
+ 
+### 로그인이 되어 있을 때
+![로그인이 되어있을 때](https://github.com/hanyoko/PLAYLIST/assets/119985173/bb8ff0fe-949d-4b34-bb01-333a219a3b48)
+```js
+<?php
+					session_start();
+					if(isset($_SESSION['id'])){
+				?>
+				<script>
+					document.querySelector(".logdiv").innerHTML = `
+						<p class="logout"><?=$_SESSION['id']."님 안녕하세요."?></p>
+						<form action="./process/logout_process.php" method="post">
+							<button type="submit">Log out</button>
+						</form>
+						`;
+				</script>
+				<?php
+					}
+				?>
+			<?php
+					session_start();
+					if(isset($_SESSION['id'])){
+				?>
+				<script>
+					document.querySelector(".joinUs").style.display = "none";
+				</script>
+				<?php
+					}
+				?>
+```
+> - 로그인이 되어 있으면 저장된 아이디 값을 받아와서 `<p class="logout"><?=$_SESSION['id']."님 안녕하세요."?></p>` 에 담아줍니다.
+> - 로그인 전에 출력되던 아이디와 비밀번호은 사라지고 "아이디님 안녕하세요." 라는 문구가 출력됩니다.
+> - Join Us 버튼 역시 display: none 으로 사라지도록 구현했습니다.
+<br/>
+ 
 ### 로그아웃 되었을 때
 ![로그아웃 되었을 때](https://user-images.githubusercontent.com/119985173/236879078-254d2cba-8ae6-40e1-ae60-74bb10d51a50.PNG)
-> - 
+> - Logout 버튼을 누르면 "로그아웃 되었습니다." 라는 문구가 출력됩니다.
+<br/>
+ 
+
