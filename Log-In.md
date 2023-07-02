@@ -89,9 +89,11 @@ login.addEventListener("click",function(){
 ### 회원가입
 ![회원가입](https://user-images.githubusercontent.com/119985173/236879118-3afc38d4-a43a-493b-979d-697e46ef9dcc.PNG)
 > - 항목으로는 아이디, 비밀번호, 비밀번호 확인, 이름, 휴대폰 번호, 주소 이렇게 생성해두었습니다.
+<br/>
 
+### 회원가입 정규표현식
 ```js
-[회원가입 정규표현식]
+
 
 <script>
 		let idChecking = false;
@@ -208,6 +210,7 @@ login.addEventListener("click",function(){
 			}
 		</script>
 ```
+<br/>
 
 ### 아이디 중복체크(이미 등록된 아이디)
 ![아이디 중복체크(이미 등록된 아이디)](https://user-images.githubusercontent.com/119985173/236879098-5d3c550f-39ac-4f77-ad0b-a6a32025a0c6.PNG)
