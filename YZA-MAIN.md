@@ -132,7 +132,7 @@ section .Lp{
  
 ###  YZA 설명
 ![YZA 설명](https://user-images.githubusercontent.com/119985173/236879072-77b70b5b-e11f-4861-a8c4-8ba2f9e0da44.PNG)
-> - **YZA에 대한 설명을 작성해보았습니다.**
+> - **YZA에 대한 설명을 간락하게 작성해보았습니다.**
 <br/>
  
 ### 음악감상
@@ -143,6 +143,59 @@ section .Lp{
  
 ### 전체 노래 목록
 ![전체 노래 목록](https://user-images.githubusercontent.com/119985173/236879107-245d3d1f-931c-42f3-b9bb-648444449ea4.PNG)
+```js
+<?php
+			$str="";
+			foreach ($arr as $value) {
+				$str0="";
+				$sql= "select * from musiclists where kinds='{$value}' LIMIT 2 ";	
+				$result= mysqli_query($conn, $sql);
+							
+				while($row=mysqli_fetch_array($result)){
+					$str0.="<li>
+						<div class='album'>
+							<img src='{$row['photourl']}'>
+						</div>
+						<div class='content'>
+							<h4>{$row['title']}</h4>
+							<p>{$row['name']}</p>
+							<p>{$row['date']}</p>
+							<p class='light'>{$row['contents']}</p>
+						</div>
+					</li>";
+				}
+
+				$str.="<div class='kind off'>
+				<p>{$value}</p>
+					<div class='kindBg'>
+						<div class='kindDesc'>
+							<ul>".$str0."</ul>
+						</div>
+					</div>
+				</div>";
+			}		
+		?>
+		
+		<section class="mainSec">
+			<div class="purplediv">
+				<h1>What's your favorite?</h1>
+			</div>
+			<div class="kinds">
+				<?=$str?>
+			</div>
+
+			<script>
+				const kinds=document.querySelectorAll(".kinds .kind");
+				for (let i = 0; i < kinds.length; i++) {
+					kinds[i].addEventListener("click",function(){
+					kinds[i].classList.toggle("off");
+					kinds[i].classList.toggle("on");
+				});
+				}
+			</script>
+		</section>		
+	</div>
+```
 > - **홈페이지 내에 등록되어 있는 전체 음악을 확인할 수 있는 부분을 구현했습니다.**
 > - **앨범 종류로는 K-POP / POP / CLASSIC / ROCK / JAZZ / HIPHOP 6가지로 구분해두었습니다.**
 <br/>
