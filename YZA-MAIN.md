@@ -8,6 +8,32 @@
 
 ## YZA 메인화면
 ![YZA 메인화면](https://user-images.githubusercontent.com/119985173/236879070-3e0cf877-e03d-4859-bf89-8b21c92fb97f.PNG)
+```css
+@keyframes opacityDiv {
+	0%{
+		opacity: 0;
+	}
+	100%{
+		opacity: 1;
+	}
+}
+
+.pade{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 600px;
+	height: 300px;
+	overflow: hidden;
+	transition: 2s;
+	opacity: 0;
+	animation: opacityDiv 3s 1s;
+	animation-fill-mode: both;
+}
+```
+> - **`@keyframes opacityDiv` 을 설정하고, `animation` 효과를 사용해서 YZA가 opacity가 커지며 천천히 나타나도록 구현했습니다.**
+
 ```js
 <?php
 $conn= mysqli_connect("#","#","#","#");
