@@ -1,6 +1,6 @@
 # 관리자 모드
 <br/>
-<details><summary>admin 로그인</summary>
+<details><summary>로그인 방법</summary>
 ID : admin <br/>
 PW : 123
 </details>
