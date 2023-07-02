@@ -2,7 +2,7 @@
 
 <br/>
 
-## Menu
+# Menu
 
 <br/>
 
@@ -118,6 +118,13 @@ section .Lp{
 ![로그인 된 메뉴](https://user-images.githubusercontent.com/119985173/236879083-d00fafd8-ee50-40c5-b7eb-0c355a2a1b85.PNG)
 > - **"test"라는 아이디로 로그인 했기 때문에, test의 MUSIC이라는 메뉴 목록이 생긴 것을 확인할 수 있습니다.**
 > - **메뉴의 목록으로는 메인 / 나만의 음악 리스트 / 음악 업로드 / 전체 음악 리스트 가 있습니다.**
+<br/>
+
+---
+<br/>
+
+# Main
+
 ###  YZA 설명
 ![YZA 설명](https://user-images.githubusercontent.com/119985173/236879072-77b70b5b-e11f-4861-a8c4-8ba2f9e0da44.PNG)
 > - **YZA에 대한 설명을 작성해보았습니다.**
