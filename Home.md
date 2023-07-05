@@ -1,4 +1,4 @@
-# 🖥️ `YZA`
+# 🖥️ YZA
 <br/>
 
 # 🏠 [HOME PAGE](http://hanyoko.dothome.co.kr/playlist)
