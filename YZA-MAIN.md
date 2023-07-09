@@ -1,8 +1,8 @@
-# 메인 페이지
+# 🖥 메인 페이지
 
 <br/>
 
-# Menu
+# 📖 Menu
 
 <br/>
 
@@ -154,7 +154,7 @@ section .Lp{
 
 <br/>
 
-# Main
+# 💻 Main
 <br/>
  
 ##  YZA 설명
