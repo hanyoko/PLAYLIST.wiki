@@ -1,7 +1,7 @@
 # 🔎 로그인을 위한 페이지들
 <br/>
 
-# YZA
+# 🎶 YZA
 <br/>
  
 ## YZA 시작화면
@@ -87,7 +87,7 @@ login.addEventListener("click",function(){
 ---
 <br/>
 
-# 🔐 Join Us
+# 🔓 Join Us
 <br/>
  
 ## 회원가입
@@ -252,7 +252,7 @@ login.addEventListener("click",function(){
 
 <br/>
  
-# Log In
+# 🔑 Log In
 <br/>
  
 ## 로그인 시도
