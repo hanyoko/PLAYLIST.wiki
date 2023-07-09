@@ -1,4 +1,4 @@
-# 로그인을 위한 페이지들
+# 🔎 로그인을 위한 페이지들
 <br/>
 
 # YZA
@@ -87,7 +87,7 @@ login.addEventListener("click",function(){
 ---
 <br/>
 
-# Join Us
+# 🔐 Join Us
 <br/>
  
 ## 회원가입
